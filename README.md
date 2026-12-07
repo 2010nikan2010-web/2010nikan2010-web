@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi, I'm Nikan!
 
-<!--
-**2010nikan2010-web/2010nikan2010-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Developer | App & Web Builder | AI Enthusiast
 
-Here are some ideas to get you started:
+I'm a developer passionate about building applications, websites, games, and AI-powered projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy turning ideas into real products and continuously learning new technologies.
+
+## What I Do
+
+- Python Development
+- Web Development
+- Android Application Development
+- Game Development with Godot
+- Telegram Bot Development
+- AI-Assisted Development
+
+## My Projects
+
+### Backgammon Game
+An Android backgammon game developed with Godot.
+
+### VPN Market Bot
+A Telegram bot built with Python for managing VPN services.
+
+### Web Development
+Building and exploring modern websites and web applications.
+
+## Currently Learning
+
+- Advanced Python
+- Software Development
+- Artificial Intelligence
+- Application Architecture
+
+## My Goal
+
+To build useful products, improve my development skills, and contribute to innovative technology projects.
+
+---
+
+**Always learning. Always building.**
